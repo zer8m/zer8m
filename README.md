@@ -12,15 +12,11 @@
 
 [코드](https://github.com/zer8m/gildentime) · [출동 단말](https://github.com/zer8m/ANCHOR-COSS) · JavaScript, React, TensorFlow.js
 
-<br>
-
 <a href="https://github.com/zer8m/whalecrew2"><img src="assets/attchacha.svg" width="100%" alt="앗!차차"></a>
 
 학과 공지와 웹에서 드래그한 공고의 마감일을 사이드바 달력에 모아 알려주는 웨일 확장앱입니다. 네이버 웨일 캠퍼스 크루 2기 팀 활동으로 만들었습니다.
 
 [코드](https://github.com/zer8m/whalecrew2) · JavaScript, Node.js, GitHub Actions
-
-<br>
 
 <a href="https://github.com/zer8m/uncoach"><img src="assets/uncoach.svg" width="100%" alt="언코"></a>
 
@@ -28,15 +24,11 @@
 
 [서비스](https://uncoach-pi.vercel.app) · [코드](https://github.com/zer8m/uncoach) · TypeScript, Next.js, PostgreSQL, Gemini API
 
-<br>
-
 <a href="https://github.com/zer8m/semoeye"><img src="assets/semoeye.svg" width="100%" alt="세모눈"></a>
 
 아이디어를 붙여넣으면 AI 검토자들이 서로 다른 관점에서 검토해 주는 서비스입니다. MABC 2026에 팀으로 참가해 만들었습니다.
 
 [서비스](https://semoeye.vercel.app) · [코드](https://github.com/zer8m/semoeye) · TypeScript, Next.js, Supabase
-
-<br>
 
 <a href="https://github.com/zer8m/lucentblock_hw"><img src="assets/exchange.svg" width="100%" alt="BTC/KRW 모의 거래소"></a>
 
